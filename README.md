@@ -1,68 +1,69 @@
-<img align= "right" width= "250" src= "https://pa1.narvii.com/6580/8098c6e9207376889eeb0532d9f5a0723c4d73f5_hq.gif"/>
+# Hi, I'm Germán 👋
 
-### Hi there 👋
+**Senior Backend Developer** at [Cocos Capital](https://cocos.capital) · Buenos Aires, Argentina 🇦🇷
 
-### I'm Germán and I'm Full Stack Developer
+I build backend systems for fintech: APIs and services that need to be reliable, observable and secure.
+I work mostly with Node.js, TypeScript, AWS and PostgreSQL, and I enjoy mentoring developers and sharing what I learn.
 
-[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/GermanTorales)
-[![Linkedin Badge](https://img.shields.io/badge/GermanTorales-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/german-torales/)](https://www.linkedin.com/in/german-torales/)
-[![Gmail Badge](https://img.shields.io/badge/-GermanTorales-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:germantorales73@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-german--torales-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/german-torales/)
+[![Email](https://img.shields.io/badge/Email-germantorales73@gmail.com-c14438?style=flat&logo=gmail&logoColor=white)](mailto:germantorales73@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=germantorales&style=flat&color=blueviolet)
 
-![Profile views](https://komarev.com/ghpvc/?username=germantorales) <img src="https://img.shields.io/github/followers/germantorales?label=Follow" style=" float:left, margin-right:10px" />
+---
 
-### Tech & Tools Preference :books:
+### 💼 What I'm doing now
 
-#### Backend:
+- 🏦 Building backend services at **Cocos Capital**, an Argentine investment platform
+- 🧑‍🏫 Mentoring and supporting developers on the team
+- ✍️ Writing about what I learn along the way
 
-![Node](https://img.shields.io/badge/node.js-%2343853D.svg?style=for-the-badge&logo=node-dot-js&logoColor=white)
+### 🧠 Experience highlights
+
+- **Backend & APIs:** REST services and microservices with Node.js, NestJS and Express
+- **Cloud & DevOps:** AWS (Certified Cloud Practitioner), Docker, Kubernetes, CI/CD with GitHub Actions
+- **Data:** PostgreSQL, MongoDB, Redis
+- **Leadership:** Tech lead and Scrum Master on product teams; technical supervisor for junior developers
+
+### 🛠️ Tech stack
+
+**Core**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Mongo](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-#### Front-end:
+**Cloud & DevOps**
 
-![HTML](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
+
+**Testing & also comfortable with**
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
 
-#### Test:
+### ✍️ Writing
 
-![Jest](https://img.shields.io/badge/Jest-323330?style=for-the-badge&logo=Jest&logoColor=white)
+- [Deploying a Node.js app to DigitalOcean with a GitHub Actions CI/CD pipeline](https://www.linkedin.com/in/german-torales/recent-activity/articles/) (in Spanish)
 
-#### Infra:
+### 📜 Certifications
 
-![NGINX](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%230db7ed.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+- AWS Certified Cloud Practitioner
+- Full Stack Development Program, Plataforma 5
 
-#### Others tools:
+---
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=red)
-
-## Github Overview
-
-<hr/>
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=GermanTorales&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
- <p><img align="center" width='100%' src="https://github-readme-streak-stats.herokuapp.com/?user=germantorales&theme=radical" alt="germantorales" /></p>
-
-<p>
-<img align="left" alt="German's Github Stats" src="https://github-readme-stats.vercel.app/api?username=germantorales&show_icons=true&locale=en&layout=compact&theme=radical" />
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=GermanTorales&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+  <img height="160" src="https://streak-stats.demolab.com/?user=GermanTorales&theme=radical&hide_border=true" alt="GitHub streak" />
 </p>
-
-<p padding='0 0 20px 0'><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=germantorales&show_icons=true&locale=en&layout=compact&theme=radical" alt="germantorales" /></p>
-
- <br />
